@@ -1,0 +1,5 @@
+{
+  "name": "Linguist AI - Document Translator",
+  "description": "Professional document translation app powered by Gemini AI. Supports PDF, DOCX, and TXT files with multi-language support and fallback translation.",
+  "requestFramePermissions": []
+}
